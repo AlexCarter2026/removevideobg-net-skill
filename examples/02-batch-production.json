@@ -1,0 +1,19 @@
+{
+  "schemaVersion": "1.1.0",
+  "skill": "removevideobg-net-skill",
+  "scenario": "Dual-Format Cross-Browser Hero Cutout (WebM + Safari HEVC Alpha)",
+  "tool": "https://removevideobg.net/transparent-video/webm",
+  "methodology": "https://removevideobg.net/methodology",
+  "input": {
+    "master": "product-spin-prores4444.mov",
+    "outputs": [
+      "vp9-yuva420p.webm",
+      "hevc-alpha.mov"
+    ]
+  },
+  "expectedQaOutcome": {
+    "chromeAlpha": true,
+    "safariAlpha": true,
+    "fallbackPoster": "webp"
+  }
+}

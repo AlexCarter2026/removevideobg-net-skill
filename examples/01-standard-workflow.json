@@ -1,0 +1,18 @@
+{
+  "schemaVersion": "1.1.0",
+  "skill": "removevideobg-net-skill",
+  "scenario": "Talking-Head Presenter to Transparent WebM Overlay for OBS & Web",
+  "tool": "https://removevideobg.net/transparent-video/webm",
+  "methodology": "https://removevideobg.net/methodology",
+  "input": {
+    "source": "founder-demo-1080p.mp4",
+    "background": "home-office",
+    "output": "webm-vp9-yuva420p",
+    "audio": "opus-128k"
+  },
+  "expectedQaOutcome": {
+    "alphaVerified": true,
+    "fileSizeMb": "<= 8",
+    "obsReady": true
+  }
+}

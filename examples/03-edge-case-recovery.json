@@ -1,0 +1,16 @@
+{
+  "schemaVersion": "1.1.0",
+  "skill": "removevideobg-net-skill",
+  "scenario": "Subject Wearing Dark Jacket Against Dim Background",
+  "tool": "https://removevideobg.net/transparent-video/webm",
+  "methodology": "https://removevideobg.net/methodology",
+  "input": {
+    "source": "low-contrast-clip.mp4",
+    "preStep": "lift-shadows-contrast-before-matting",
+    "output": "prores4444"
+  },
+  "expectedQaOutcome": {
+    "shoulderEdgeStability": "high",
+    "zeroBackgroundBleed": true
+  }
+}
